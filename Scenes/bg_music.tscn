@@ -1,0 +1,19 @@
+[gd_scene load_steps=7 format=3 uid="uid://dl44nlm4htaom"]
+
+[ext_resource type="AudioStream" uid="uid://cumuty7d3jrpr" path="res://Assets/musics/Light Ambience 1.mp3" id="1_cf2u6"]
+[ext_resource type="AudioStream" uid="uid://qe7kavojv4sd" path="res://Assets/musics/Light Ambience 2.mp3" id="2_b1cvv"]
+[ext_resource type="AudioStream" uid="uid://cap33b3d353jf" path="res://Assets/musics/Light Ambience 3.mp3" id="3_5jw38"]
+[ext_resource type="AudioStream" uid="uid://cy0nife5x0eua" path="res://Assets/musics/Light Ambience 4.mp3" id="4_rfjur"]
+[ext_resource type="AudioStream" uid="uid://c3am2lipia8qr" path="res://Assets/musics/Light Ambience 5.mp3" id="5_h5m7e"]
+
+[sub_resource type="AudioStreamPlaylist" id="AudioStreamPlaylist_0qqcp"]
+stream_count = 5
+stream_0 = ExtResource("1_cf2u6")
+stream_1 = ExtResource("2_b1cvv")
+stream_2 = ExtResource("3_5jw38")
+stream_3 = ExtResource("4_rfjur")
+stream_4 = ExtResource("5_h5m7e")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer"]
+stream = SubResource("AudioStreamPlaylist_0qqcp")
+autoplay = true

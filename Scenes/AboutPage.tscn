@@ -1,0 +1,68 @@
+[gd_scene load_steps=7 format=3 uid="uid://c5v3kgejqkcrg"]
+
+[ext_resource type="Texture2D" uid="uid://fqywmxjprcmu" path="res://Assets/0_backdrop_about.png" id="1_kk3by"]
+[ext_resource type="FontFile" uid="uid://cojxj158x7cjs" path="res://Assets/VCR_OSD_MONO_1.001.ttf" id="2_lxuis"]
+[ext_resource type="Script" path="res://Scripts/Scenes/BackBtn.cs" id="2_s4khh"]
+[ext_resource type="Theme" uid="uid://baoli0wg44fmt" path="res://temp_classic_button.tres" id="2_xx5mb"]
+[ext_resource type="Texture2D" uid="uid://dmslknb18fso6" path="res://Assets/0_asset_character-removebg-preview.png" id="3_qwvw3"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ucy4d"]
+texture = ExtResource("1_kk3by")
+
+[node name="AboutPage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ucy4d")
+
+[node name="BtnBack" type="Button" parent="."]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 35.0
+offset_right = 375.0
+offset_bottom = 75.0
+theme = ExtResource("2_xx5mb")
+theme_override_fonts/font = ExtResource("2_lxuis")
+text = "Back"
+script = ExtResource("2_s4khh")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(640, 360)
+scale = Vector2(0.646392, 0.646392)
+texture = ExtResource("3_qwvw3")
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 870.0
+offset_top = 137.0
+offset_right = 1178.0
+offset_bottom = 663.0
+theme_override_fonts/font = ExtResource("2_lxuis")
+text = "Lorem ipsum dolor sit amet consectetur adipiscing elit laoreet pellentesque enim habitasse, gravida conubia mus praesent ullamcorper hac suscipit etiam aliquet. Libero dis pharetra integer ad mattis tempor ornare, lobortis rhoncus vel placerat facilisi dictum nullam vulputate, at ante aliquam urna penatibus consequat. Lacinia tellus accumsan malesuada neque tincidunt ullamcorper inceptos cubilia pharetra vehicula sapien mollis, tempor sagittis quam vel vestibulum dis aliquet facilisis arcu orci laoreet.
+"
+autowrap_mode = 2
+
+[node name="Label" type="Label" parent="."]
+offset_left = 155.0
+offset_top = 151.0
+offset_right = 463.0
+offset_bottom = 677.0
+theme_override_fonts/font = ExtResource("2_lxuis")
+text = "NAMA				: NIETO SALIM MAULA
+KELAS				: 2A D4 TIF POLBAN
+ANGKATAN	: 2023
+
+Lorem ipsum dolor sit amet consectetur adipiscing elit laoreet pellentesque enim habitasse, gravida conubia mus praesent ullamcorper hac suscipit etiam aliquet. Libero dis pharetra integer ad mattis tempor ornare, lobortis rhoncus vel placerat facilisi dictum nullam vulputate, at ante aliquam urna penatibus consequat. Lacinia tellus accumsan malesuada neque tincidunt ullamcorper inceptos cubilia pharetra vehicula sapien mollis, tempor sagittis quam vel vestibulum dis aliquet facilisis arcu orci laoreet."
+autowrap_mode = 2
+
+[connection signal="pressed" from="BtnBack" to="BtnBack" method="_on_BtnBack_pressed"]

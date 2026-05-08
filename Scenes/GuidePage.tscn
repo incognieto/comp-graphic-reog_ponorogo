@@ -1,0 +1,70 @@
+[gd_scene load_steps=6 format=3 uid="uid://lxvihw3et5w1"]
+
+[ext_resource type="Texture2D" uid="uid://cj8xitvpglyce" path="res://Assets/0_backdrop_guide.png" id="1_uw3oi"]
+[ext_resource type="FontFile" uid="uid://cojxj158x7cjs" path="res://Assets/VCR_OSD_MONO_1.001.ttf" id="2_1xxkb"]
+[ext_resource type="Theme" uid="uid://baoli0wg44fmt" path="res://temp_classic_button.tres" id="2_n0sj3"]
+[ext_resource type="Script" path="res://Scripts/Scenes/BackBtn.cs" id="2_obims"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ohsk5"]
+texture = ExtResource("1_uw3oi")
+
+[node name="GuidePage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ohsk5")
+
+[node name="BtnBack" type="Button" parent="."]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 35.0
+offset_right = 375.0
+offset_bottom = 75.0
+theme = ExtResource("2_n0sj3")
+theme_override_fonts/font = ExtResource("2_1xxkb")
+text = "Back"
+script = ExtResource("2_obims")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 134.0
+offset_right = 380.0
+offset_bottom = 660.0
+theme_override_fonts/font = ExtResource("2_1xxkb")
+text = "SISTEM DI LAKUKAN UNTUK MANAJEMEN PENUGASAN PADA MATA KULIAH KOMPUTER GRAFIK"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 485.0
+offset_top = 130.0
+offset_right = 793.0
+offset_bottom = 656.0
+theme_override_fonts/font = ExtResource("2_1xxkb")
+text = "SISTEM DI LAKUKAN UNTUK MANAJEMEN PENUGASAN PADA GODOT4"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label3" type="Label" parent="."]
+offset_left = 892.0
+offset_top = 131.0
+offset_right = 1200.0
+offset_bottom = 657.0
+theme_override_fonts/font = ExtResource("2_1xxkb")
+text = "SISTEM DI LAKUKAN UNTUK MANAJEMEN PENUGASAN PADA MATERI 2D DAN TRANSFORMASI GEOMETRI"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[connection signal="pressed" from="BtnBack" to="BtnBack" method="_on_BtnBack_pressed"]

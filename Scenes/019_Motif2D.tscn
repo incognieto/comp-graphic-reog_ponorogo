@@ -1,0 +1,132 @@
+[gd_scene load_steps=7 format=3 uid="uid://bhkkf3s3n638r"]
+
+[ext_resource type="Texture2D" uid="uid://cdx1q5keg2juk" path="res://Assets/0_background_karya.jpg" id="1_ku3v1"]
+[ext_resource type="Script" path="res://Scripts/Scenes/Karya1.cs" id="2_ivqaw"]
+[ext_resource type="Theme" uid="uid://baoli0wg44fmt" path="res://temp_classic_button.tres" id="3_u2jnx"]
+[ext_resource type="FontFile" uid="uid://cojxj158x7cjs" path="res://Assets/VCR_OSD_MONO_1.001.ttf" id="4_i4gx8"]
+[ext_resource type="Script" path="res://Scripts/Scenes/BackBtn.cs" id="5_ojfdv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7o2a8"]
+texture = ExtResource("1_ku3v1")
+
+[node name="Karya5" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_7o2a8")
+
+[node name="BackPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 119.0
+offset_right = 361.0
+offset_bottom = 669.0
+
+[node name="labelAnimationSpeed" type="Label" parent="BackPanel"]
+layout_mode = 0
+offset_left = 93.0
+offset_top = 158.0
+offset_right = 221.0
+offset_bottom = 181.0
+text = "AnimationSpeed"
+
+[node name="labelVerticalRange" type="Label" parent="BackPanel"]
+layout_mode = 0
+offset_left = 103.0
+offset_top = 235.0
+offset_right = 210.0
+offset_bottom = 258.0
+text = "VerticalRange"
+
+[node name="labelScalingSpeed" type="Label" parent="BackPanel"]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 319.0
+offset_right = 211.0
+offset_bottom = 342.0
+text = "ScalingSpeed"
+
+[node name="Node2D" type="Node2D" parent="."]
+script = ExtResource("2_ivqaw")
+
+[node name="BtnBack" type="Button" parent="Node2D"]
+offset_left = 1145.0
+offset_top = 15.0
+offset_right = 1265.0
+offset_bottom = 55.0
+theme = ExtResource("3_u2jnx")
+theme_override_fonts/font = ExtResource("4_i4gx8")
+text = "Back"
+script = ExtResource("5_ojfdv")
+
+[node name="checkJarananAnimation" type="CheckButton" parent="Node2D"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 87.5
+offset_top = 139.0
+offset_right = 320.5
+offset_bottom = 170.0
+grow_horizontal = 2
+text = "checkJarananAnimation"
+
+[node name="checkReogAnimation" type="CheckButton" parent="Node2D"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 87.5
+offset_top = 179.0
+offset_right = 320.5
+offset_bottom = 210.0
+grow_horizontal = 2
+text = "checkReogAnimation"
+
+[node name="checkKlanaAnimation" type="CheckButton" parent="Node2D"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 87.5
+offset_top = 219.0
+offset_right = 320.5
+offset_bottom = 250.0
+grow_horizontal = 2
+text = "checkKlanaAnimation"
+
+[node name="sliderAnimationSpeed" type="HSlider" parent="Node2D"]
+offset_left = 87.5
+offset_top = 300.0
+offset_right = 320.5
+offset_bottom = 331.0
+max_value = 10.0
+value = 1.0
+
+[node name="sliderVerticalRange" type="HSlider" parent="Node2D"]
+offset_left = 87.5
+offset_top = 380.0
+offset_right = 320.5
+offset_bottom = 411.0
+max_value = 200.0
+step = 50.0
+value = 50.0
+
+[node name="sliderScalingSpeed" type="HSlider" parent="Node2D"]
+offset_left = 87.5
+offset_top = 460.0
+offset_right = 320.5
+offset_bottom = 491.0
+max_value = 10.0
+value = 1.0
+
+[connection signal="pressed" from="Node2D/BtnBack" to="Node2D/BtnBack" method="_on_BtnBack_pressed"]

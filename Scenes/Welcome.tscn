@@ -1,0 +1,161 @@
+[gd_scene load_steps=6 format=3 uid="uid://2jnayay8fv7m"]
+
+[ext_resource type="Script" path="res://Scripts/Scenes/Welcome.cs" id="1_4mi8f"]
+[ext_resource type="Texture2D" uid="uid://n7x44383uy3c" path="res://Assets/0_background_menu.jpg" id="2_i6eft"]
+[ext_resource type="FontFile" uid="uid://cojxj158x7cjs" path="res://Assets/VCR_OSD_MONO_1.001.ttf" id="3_dot43"]
+[ext_resource type="Theme" uid="uid://baoli0wg44fmt" path="res://temp_classic_button.tres" id="3_yypsw"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l13hm"]
+texture = ExtResource("2_i6eft")
+
+[node name="Welcome" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4mi8f")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 2
+offset_right = 1280.0
+offset_bottom = 720.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_l13hm")
+
+[node name="ButtonKarya" type="Button" parent="."]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 272.0
+offset_right = 774.0
+offset_bottom = 329.0
+theme = ExtResource("3_yypsw")
+theme_override_fonts/font = ExtResource("3_dot43")
+theme_override_font_sizes/font_size = 20
+text = "Karya ETS (No Fill)"
+
+[node name="ButtonKaryaFill" type="Button" parent="."]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 342.0
+offset_right = 774.0
+offset_bottom = 399.0
+theme = ExtResource("3_yypsw")
+theme_override_fonts/font = ExtResource("3_dot43")
+theme_override_font_sizes/font_size = 20
+text = "Karya ETS (Fill)"
+
+[node name="ButtonAbout" type="Button" parent="."]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 412.0
+offset_right = 774.0
+offset_bottom = 469.0
+theme = ExtResource("3_yypsw")
+theme_override_fonts/font = ExtResource("3_dot43")
+theme_override_font_sizes/font_size = 20
+text = "About"
+
+[node name="ButtonGuide" type="Button" parent="."]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 482.0
+offset_right = 774.0
+offset_bottom = 539.0
+theme = ExtResource("3_yypsw")
+theme_override_fonts/font = ExtResource("3_dot43")
+theme_override_font_sizes/font_size = 20
+text = "Guide"
+
+[node name="ButtonExit" type="Button" parent="."]
+layout_mode = 0
+offset_left = 540.0
+offset_top = 552.0
+offset_right = 774.0
+offset_bottom = 609.0
+theme = ExtResource("3_yypsw")
+theme_override_fonts/font = ExtResource("3_dot43")
+theme_override_font_sizes/font_size = 20
+text = "Exit"
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="Title" type="Label" parent="MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+text = "Hello World"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnKarya1" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Karya 1"
+
+[node name="BtnKarya2" type="Button" parent="MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Karya 2"
+
+[node name="BtnKarya3" type="Button" parent="MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Karya 3"
+
+[node name="BtnKarya4" type="Button" parent="MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Karya 4"
+
+[node name="BtnAbout" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "About"
+
+[node name="BtnGuide" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Guide"
+
+[node name="BtnExit" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Exit"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Menu"
+
+[connection signal="pressed" from="ButtonKarya" to="." method="_on_BtnKarya5_pressed"]
+[connection signal="pressed" from="ButtonKaryaFill" to="." method="_on_BtnKarya6_pressed"]
+[connection signal="pressed" from="ButtonAbout" to="." method="_on_BtnAbout_pressed"]
+[connection signal="pressed" from="ButtonGuide" to="." method="_on_BtnGuide_pressed"]
+[connection signal="pressed" from="ButtonExit" to="." method="_on_BtnExit_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BtnKarya1" to="." method="_on_BtnKarya1_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BtnKarya2" to="." method="_on_BtnKarya2_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BtnKarya3" to="." method="_on_BtnKarya3_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BtnKarya4" to="." method="_on_BtnKarya4_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BtnAbout" to="." method="_on_BtnAbout_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BtnGuide" to="." method="_on_BtnGuide_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BtnExit" to="." method="_on_BtnExit_pressed"]
